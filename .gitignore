@@ -22,3 +22,6 @@ env/
 .vscode/
 *.swp
 *.idea/
+
+# environment_files
+creds.env
